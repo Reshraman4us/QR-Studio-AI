@@ -1,0 +1,8 @@
+{
+  "name": "QR Studio AI",
+  "description": "The ultimate AI-powered QR code generator with premium features, analytics, and smart personalization.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
